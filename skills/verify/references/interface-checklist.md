@@ -17,13 +17,13 @@ Mechanics that generated interfaces most often get wrong. The correctness review
 - Paste is never blocked.
 - Spellcheck is off for emails, codes and usernames.
 - The submit button stays enabled until the request starts, then shows progress.
-- Errors sit next to their field, and the first one gets focus after a failed submit.
+- Errors sit next to their field, and the first one gets focus after a failed submit. A failed field re-checks live until it's fixed; no field shows an error while it's first being filled in.
 - Placeholders show an example of the expected format.
 - Leaving a page with unsaved changes asks first.
 
 ## Motion
 
-- Movement respects `prefers-reduced-motion`.
+- Movement respects `prefers-reduced-motion`, and the reduced version has no large zoom, spin, parallax or full-screen drift. In the full version those are a design choice, not a finding.
 - Animate `transform` and `opacity`, and list the transitioned properties rather than using `transition: all`.
 - `transform-origin` matches where the motion should come from; SVG transforms go on a group with `transform-box: fill-box`.
 - Animations can be interrupted by new input.
@@ -63,7 +63,9 @@ Mechanics that generated interfaces most often get wrong. The correctness review
 - Taps don't wait on double-tap zoom (`touch-action: manipulation`). The tap highlight is off, and every tappable element has its own `:active` state instead.
 - Modals, drawers and sheets contain their scroll (`overscroll-behavior: contain`), and an app's root sets `overscroll-behavior: none` unless pull-to-refresh is wanted.
 - Full-height layouts use `100dvh` (app shells) or `100svh` (heroes), never a bare `100vh`.
-- During a drag, text selection is off and the dragged element is inert.
+- During a drag, text selection is off and the dragged element is inert. Button, tab and chip labels aren't selectable; content, anything worth copying, and a real link's long-press menu are left alone.
+- Only a modal dims the page. A panel used alongside the page has no scrim and no focus trap.
+- A sticky header's edge appears only while content sits under it, unless the line belongs to the design.
 - Autofocus is rare and avoided on touch devices.
 - Full-bleed layouts respect safe-area insets, and no container shows an accidental scrollbar.
 - Layout uses flex and grid rather than JavaScript measurement.

@@ -42,7 +42,7 @@ Read [frontend-mechanics.md](references/frontend-mechanics.md) for any web UI wo
 ## Decisions
 
 - Typography, layout, structure, colour, motion and copy each encode something true about the product or its content.
-- Install a library only when the existing stack and platform primitives can't do the job well.
+- Install a library only when the existing stack and platform primitives can't do the job well. Menus, comboboxes, dialogs, drawers, toasts and date pickers are where a hand-built version fails, usually on keyboard and focus handling, so never assemble one from bare `div`s. Take the first of these that covers the behaviour: the project's own component; the platform's (`<dialog>`, `<select>`, `popover`, a native control); an accessible unstyled library, such as [Base UI](https://base-ui.com) in React. Plain animation starts with CSS.
 - Taste breaks ties; it never overrides explicit instruction or the project's truth. Contextual taste outranks global taste.
 - A polish pass refines; it never smuggles in a redesign. If the concept itself is wrong, say so and recommend a redesign instead.
 

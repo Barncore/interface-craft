@@ -51,6 +51,8 @@ A frame at 60Hz has 16.7ms; at 120Hz, which most phones and many laptops now run
 
 Respect `prefers-reduced-motion` with an intentional alternative that keeps state change and hierarchy: replace slides and scales with an opacity change, drop parallax and autoplay. A global `0.01ms` kill switch that erases useful feedback is a defect too.
 
+Some kinds of motion make people with vestibular conditions dizzy or sick, so the reduced version drops these first: large zooms and scaling, spinning, parallax and layers moving at different speeds, movement at the edge of vision, and big shapes or full-screen backgrounds that drift or sway. Swap each for a fade or a still frame. This decides what the reduced version leaves out; it puts no limit on the full version. When the brief calls for this motion, design it at full strength and plan its still version alongside. One habit costs the full version nothing: ease a large jump in brightness, such as a theme switch, instead of snapping it. Sources: [WebKit on motion triggers](https://webkit.org/blog/7551/responsive-design-for-motion/) and Apple's [motion guidance](https://developer.apple.com/design/human-interface-guidelines/motion).
+
 ## Check
 
 Inspect enter, interruption, reversal and exit. A beautiful entrance with a confused exit is still confused.

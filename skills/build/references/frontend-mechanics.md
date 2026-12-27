@@ -11,6 +11,7 @@ The craft floor for web UI. These are defaults that generated interfaces most of
 - Prefer undo over confirmation when recovery is safe; confirm only what is truly unrecoverable.
 - Optimistic local updates roll back with clear feedback on a server error. Feedback appears near its trigger.
 - Overlays escape `overflow` ancestors (dialog, popover, portal). A modal is for tasks that need interruption or protected focus; try inline or progressive disclosure first.
+- Dim the page only behind a modal, where the scrim says the rest is blocked. A side panel, inspector or drawer that people use alongside the page gets no scrim and no focus trap: a `<dialog>` opened with `show()` leaves the page usable, and `showModal()` blocks it.
 - Default state keeps content visible: if a script fails, entrance animations must not leave the page blank.
 
 ## Layout and space
@@ -46,6 +47,7 @@ For websites and web apps on a phone: the fixes that separate a website in a bro
 - Optical alignment beats geometric for icons in buttons, punctuation and curves.
 - Decorative layers (glows, gradients, blurs) set `pointer-events: none`.
 - A 1px outline helps images hold their edge against a similar background.
+- A sticky header shows its edge (a hairline, a soft shadow or a fade) only while content sits under it; at the top of the page, a permanent border separates nothing. Watch a 1px marker above the header with an `IntersectionObserver` rather than listening to scroll. A rule that belongs to the design's own line work stays. Native navigation bars do this themselves.
 
 ## Common AI tells
 

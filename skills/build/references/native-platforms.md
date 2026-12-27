@@ -13,6 +13,7 @@ Sources: [Apple Human Interface Guidelines](https://developer.apple.com/design/h
 - Check VoiceOver order, names, actions and focus after transitions. Pair haptic or sound feedback with a visible state.
 - On iPad, plan for changing window sizes, multiple columns, pointer and keyboard. A larger screen is room for simultaneous context, not a magnified phone.
 - Custom motion and materials keep clear boundaries, readable contrast, and reduced-motion and reduced-transparency alternatives.
+- For see-through bars and sheets, use the system materials, which adapt to the user's transparency and contrast settings. Never layer one see-through surface over another.
 
 ## Android and adaptive windows
 
@@ -22,6 +23,13 @@ Sources: [layout basics](https://developer.android.com/design/ui/mobile/guides/l
 - Use the system Back model consistently, including transient surfaces.
 - Keep visible focus for keyboard and alternative input; check TalkBack names, reading order and state announcements; give every gesture-only action an accessible path.
 - Treat density, font scaling and touch reach as real layout conditions. A brand palette and motion language can coexist with platform components, so check contrast and semantic roles after customising.
+
+## Forms and sheets
+
+For both platforms.
+
+- Check a form when the user submits it. Once a field has failed, re-check it live as they correct it; until then, stay quiet while they type.
+- Dim the screen only behind a task that blocks it. A sheet people use alongside the screen behind it (a nonmodal sheet on iOS, a standard bottom sheet in Material) leaves that screen lit and usable.
 
 ## Touch, motion and haptics
 
@@ -35,6 +43,7 @@ For both platforms. These replace web habits that don't survive a touchscreen; t
 - A haptic fires in the same frame as the visual it confirms, at most once per user action, and never as the only feedback, since many people switch haptics off. Match it to the moment: a selection tick as a value passes a step (picker, slider detent, segmented control); a light impact when something snaps home or a drag commits; a medium impact for a heavy landing or a destructive action; a success or error notification for an operation's outcome. Nothing on scroll, and nothing on an entrance the user didn't cause.
 - Text scales, so a height measured at the default size is wrong at 200%. Measure at layout time or animate a transform; never animate to a hard-coded height.
 - Motion runs on the UI thread. In React Native that means Reanimated and Gesture Handler rather than core `Animated` or `PanResponder`, and the native stack's screen transitions rather than ones rebuilt in JavaScript. Judge feel on a release build on the slowest supported device; a simulator, Expo Go and a fast phone all flatter it.
+- When the system's reduced-motion setting is on, drop the motion that makes people feel sick first; the Reduced motion section of [motion-mechanics.md](motion-mechanics.md) lists it. The full version keeps its motion.
 
 ## Reviewing native work
 

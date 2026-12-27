@@ -23,7 +23,7 @@ Preserve an established token API and colour notation unless the task includes a
 - **Commit at region scale.** Let the strongest colour own a deliberate region or role; scattered tiny accents over a neutral ground aren't a strategy.
 - **Tinted neutrals** earn their tint by creating cohesion; plain grey is equally valid.
 - **Secondary text on a coloured surface** comes from that surface's hue, not a washed-out grey.
-- **Prefer explicit computed colours** over stacks of translucent overlays, which make contrast depend on whatever sits behind them.
+- **Prefer explicit computed colours** over stacks of translucent overlays, which make contrast depend on whatever sits behind them. See-through toolbars and panels are a style, so they come from the brief or the design's own language, not from habit.
 - **Meaning varies by culture.** Red means gains in Chinese financial interfaces. Where colour carries meaning (finance, status), make it a per-locale token.
 
 ## Themes and contrast
@@ -31,6 +31,7 @@ Preserve an established token API and colour notation unless the task includes a
 - Design dark-theme relationships deliberately; page, raised surface, border, text, muted text and accents each need different changes. Mechanically inverting lightness rarely preserves them.
 - Support `prefers-contrast: more` with a visibly wider lightness gap.
 - Measure contrast on the final rendered pair, accounting for transparency and what scrolls behind translucent surfaces. OKLCH lightness separation is a screening heuristic, not a test.
+- When a design does use see-through surfaces, keep them legible. Never layer one light translucent surface over another. Set text on them in a stronger colour and a slightly heavier weight than it would need on a solid ground. Make them readable before any user setting applies, then let `prefers-contrast: more` and `prefers-reduced-transparency: reduce` raise the background towards solid and drop the blur. Safari doesn't support the second query (checked December 2026), so it can't be the only safeguard.
 - WCAG 2.2 AA: 4.5:1 for ordinary text, 3:1 for large text and for non-text UI components. Large means at least 18 **points** (about 24 CSS px) or 14 points bold (about 18.67 CSS px); the thresholds are not 18px and 14px. APCA, where a project uses it: Lc 75 minimum for body text (90 preferred), Lc 60 for other text.
 - Check every pair in both light and dark themes and in interactive states, and simulate common colour-vision deficiencies; status never relies on colour alone.
 - If a contrast fix is requested, adjust lightness first and keep chroma and hue where possible, then remeasure. Report measured failures separately from palette opinions.
