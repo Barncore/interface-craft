@@ -62,7 +62,7 @@ General questions get the person people want to be. Specific episodes get what a
 
 ### Their language: going deeper on what they've said
 
-- **Clean follow-ups.** Use the user's exact words and add as little of your own as possible. "What kind of [their word] is that [their word]?" "Is there anything else about [their word]?" "That [their word] is like what?" These open up a metaphor or a vague word without steering it. (Clean Language.)
+- **Clean follow-ups.** Use the user's exact words and add as little of your own as possible. "What kind of [their word] is that [their word]?" "Is there anything else about [their word]?" "That [their word] is like what?" These open up a metaphor or a vague word without steering it. (Clean Language.) Asked cold, the bare template reads as odd and abstract, and one user said it didn't get them thinking. Anchor it to a real moment the user already described, so it asks about something they lived. *Tool library:* the user called the borrowing desk "a bit of a chat"; rather than "What kind of chat is that chat?", ask "Last time someone came in for the post-hole digger, what did that chat actually cover?"
 - **Push their metaphor.** When the user offers a metaphor, explore it. Cold metaphor questions ("if your brand were an animal…") feel like homework; their own metaphors don't. *Mastering studio:* "You called it a listening room. What happens in a listening room that doesn't happen in a studio?"
 - **Name their tension back.** Reflect a tension they stated in passing and ask which side wins when the two collide.
 
