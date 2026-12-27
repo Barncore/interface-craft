@@ -31,6 +31,8 @@ A project can record deliberate choices in `DESIGN.md` under **Lint exceptions**
 
 An empty findings array is not a complete audit. In the pinned engine's pilot (nine cases, September 2026) it caught linked CSS and rendered contrast changes, missed a JavaScript-only condition in source mode as expected, and missed an unlabelled input. An exit code of 1, invalid JSON or a timeout is an operational failure, never a pass. Don't rerun a scan that already returned usable findings in the same review.
 
+Contrast over images, checked on test pages in browser mode (December 2026): it caught unreadable text over a CSS background image and over an `<img>`, far down a long page, in text revealed on scroll, and text stuck at a third of its opacity. It missed a pinned section whose background brightens as you scroll, so look at text there at several scroll positions.
+
 ## Web pattern checks
 
 Without the engine, or alongside it, look for these by reading the changed files. They are presence checks only.

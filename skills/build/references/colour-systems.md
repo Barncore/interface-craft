@@ -21,6 +21,7 @@ Preserve an established token API and colour notation unless the task includes a
 - **Tokens by role, used in their role.** A separator token used as text breaks the next theme change. If a role has no token, add one rather than borrowing by value.
 - **Emphasis.** When filled colour marks the primary action, give it to one action per decision context and keep peers neutral. Colour on the background reads as primary; colour on the label reads as a link. Selected states may use the accent on glyph and label.
 - **Commit at region scale.** Let the strongest colour own a deliberate region or role; scattered tiny accents over a neutral ground aren't a strategy.
+- **When the content brings the colour** (artwork, products, swatches, maps), keep the interface around it neutral so it doesn't compete.
 - **Tinted neutrals** earn their tint by creating cohesion; plain grey is equally valid.
 - **Secondary text on a coloured surface** comes from that surface's hue, not a washed-out grey.
 - **Prefer explicit computed colours** over stacks of translucent overlays, which make contrast depend on whatever sits behind them. See-through toolbars and panels are a style, so they come from the brief or the design's own language, not from habit.
@@ -29,6 +30,7 @@ Preserve an established token API and colour notation unless the task includes a
 ## Themes and contrast
 
 - Design dark-theme relationships deliberately; page, raised surface, border, text, muted text and accents each need different changes. Mechanically inverting lightness rarely preserves them.
+- Changing a text token's value inside a section doesn't recolour text that inherits its colour. Inheritance passes down the colour already worked out on `body`, so restate `color: var(--ink)` on the section that redefines `--ink`.
 - Support `prefers-contrast: more` with a visibly wider lightness gap.
 - Measure contrast on the final rendered pair, accounting for transparency and what scrolls behind translucent surfaces. OKLCH lightness separation is a screening heuristic, not a test.
 - When a design does use see-through surfaces, keep them legible. Never layer one light translucent surface over another. Set text on them in a stronger colour and a slightly heavier weight than it would need on a solid ground. Make them readable before any user setting applies, then let `prefers-contrast: more` and `prefers-reduced-transparency: reduce` raise the background towards solid and drop the blur. Safari doesn't support the second query (checked December 2026), so it can't be the only safeguard.

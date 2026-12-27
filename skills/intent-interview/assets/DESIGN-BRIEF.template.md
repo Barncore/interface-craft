@@ -40,6 +40,8 @@ Filled in at the close, once the user confirms it.
 - **The one thing:** what it must say, in one sentence.
 - **The shift:** how people see the project before, and how they should see it after.
 - **The tension it holds:**
+- **The moment:** the one thing people should remember, in the user's words, and where it happens in the design. If the interview turned up several, the one the user ranked first.
+- **The ending:** how people should leave, and the last thing they see or do. For a tool, how it feels when a task is finished.
 - **Taken from the readings:** what came from each.
 - **Rules out:** including the category default.
 - **Direction image:** <path>

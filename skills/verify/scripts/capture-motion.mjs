@@ -3,7 +3,7 @@
 // time, so two runs give identical frames and a frame can be compared with any
 // other. See ../references/render-and-capture.md for when and how to use it.
 import { createRequire } from 'node:module';
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { execSync, execFileSync } from 'node:child_process';
 
@@ -23,8 +23,9 @@ const HELP = `Usage: node capture-motion.mjs <url> --out <dir> [options]
   --sheet <ms,ms,...>  Also write sheet.png: the frames nearest these times after
                        the start frame, side by side (needs ffmpeg on PATH)
   --reduced-motion     Emulate prefers-reduced-motion: reduce
-  --channel <name>     Browser channel: chrome, msedge or chromium. Default: try
-                       chrome, then msedge, then Playwright's own Chromium
+  --channel <name>     Browser channel: chrome, msedge or chromium. Default: the
+                       browser named in CHROME_PATH or PUPPETEER_EXECUTABLE_PATH,
+                       then chrome, then msedge, then Playwright's own Chromium
   --playwright <dir>   Path to a playwright or playwright-core package folder.
                        Default: resolve from the current folder, then npm's global root
 
@@ -63,6 +64,10 @@ function loadPlaywright(explicit) {
 }
 
 async function launch(chromium, channel) {
+  // A browser the user named wins, and a failure there is reported rather than
+  // hidden by opening a different browser they may have chosen to avoid.
+  const named = channel ? null : [process.env.CHROME_PATH, process.env.PUPPETEER_EXECUTABLE_PATH].find((p) => p && existsSync(p));
+  if (named) return { browser: await chromium.launch({ executablePath: named }), channel: named };
   const order = channel ? [channel === 'chromium' ? undefined : channel] : ['chrome', 'msedge', undefined];
   let last;
   for (const ch of order) {

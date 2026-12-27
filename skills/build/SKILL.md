@@ -33,6 +33,7 @@ Read [frontend-mechanics.md](references/frontend-mechanics.md) for any web UI wo
 | [direct-manipulation.md](references/direct-manipulation.md) | Drag, swipe, snapping, gesture-driven or interruptible motion |
 | [interaction-craft.md](references/interaction-craft.md) | Measured containers, exit lifecycles, shared-element identity, sound, prefetching, icon morphs |
 | [concept-fidelity.md](references/concept-fidelity.md) | The user chose an image, comp or prototype as the build target |
+| [image-sets.md](references/image-sets.md) | The design needs several images that belong together, or text sits over a photo |
 | [transformations.md](references/transformations.md) | Feedback like bolder, quieter, more delightful, distil, harden, overdrive |
 | [native-platforms.md](references/native-platforms.md) | iOS, iPadOS or Android work |
 | [worst-case-data.md](../verify/references/worst-case-data.md) | Lists, cards, tables or any component that shows user data |

@@ -16,6 +16,7 @@ These values come from Emil Kowalski's practice and are tuned for product UI. St
 - **Physicality.** Enter from `scale(0.9 to 0.97)` with opacity, never `scale(0)`. Popovers, menus and tooltips grow from their trigger (`transform-origin` at the trigger); modals stay centred. Press feedback around `scale(0.97)` on `:active`. Exits are quieter than entrances.
 - **Stagger** only things that appear as a list, 30 to 80ms apart, with a capped total. It is decorative, so it never blocks interaction, and not every scrolled section is a list.
 - **Asymmetric timing.** Slow where the user is deciding (a press-and-hold), fast where the system responds (the release).
+- **Crossfading full pictures.** When one opaque image or scene replaces another in the same spot, keep the old one at full strength underneath, fade only the new one in, then remove the old. Fading both lets the page show through halfway: two identical grey layers dropped from 192 to 145 at the midpoint, a visible dip. Text and cut-out shapes don't cover what's under them, so those still fade both ways.
 - **Masking a rough crossfade.** A brief `filter: blur(2px)` during the transition blends two states into one perceived change; keep blur under 20px, as heavy blur is expensive in Safari.
 - After the first tooltip in a toolbar opens, show the rest instantly with no delay or animation.
 

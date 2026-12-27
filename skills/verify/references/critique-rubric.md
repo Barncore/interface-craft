@@ -18,7 +18,7 @@ Before anything else: could an unrelated product use this unchanged? Answer from
 - Does the form grow from the subject, product and audience in the brief?
 - Is there one coherent system of type, colour, spacing, surfaces, imagery and motion, with every part committed to it?
 - Is the signature idea memorable and earned, or merely decorative? Does each distinctive choice improve the intended experience?
-- Is expressive energy placed deliberately, or sprayed everywhere?
+- Is expressive energy placed deliberately, or sprayed everywhere? Does the strongest point land on the moment the brief names?
 - Where a glow, iridescent, chrome, holographic or optical effect appears: is it executed at reference grade, or a cheap approximation? A cheap version is worse than leaving it out, and no automated rule can tell the two apart.
 
 ## Interaction and space

@@ -50,7 +50,7 @@ Each board is a key screen beside a few swatches from that reading's world, and 
 
 ### The close is one direction
 
-Claude merges what you kept into one direction, writes its full twelve-dimension spec into `DESIGN-BRIEF.md`, and makes one direction image. The spec is what gets built; the image is a reference for the feel. Only now does your taste profile weigh in.
+Claude merges what you kept into one direction, writes its full twelve-dimension spec into `DESIGN-BRIEF.md`, and makes one direction image. The direction names the one moment people should remember and how they should leave, so the design's strongest effect goes where you said it matters. The spec is what gets built; the image is a reference for the feel. Only now does your taste profile weigh in.
 
 The research behind each of these choices, with sources and how strong the evidence is, is in [research.md](research.md).
 
@@ -84,6 +84,8 @@ A reviewer that watched the work being built tends to agree with it. So `verify`
 | Correctness | Accessibility and interface standards. The only track that can block delivery. | The craft critique |
 | Craft | Whether the work feels arrived at and serves the brief | The detector output, which would anchor it |
 
+The craft reviewer looks at the screenshots before it opens the brief and writes down what stayed with it. Then it compares that with the moment you wanted remembered. It's one reader's reaction, so it never blocks anything.
+
 Findings come in three kinds that never get mixed up. Hard-gate failures are demonstrable defects. Warnings are likely problems that need context. Critique is a judgment call, and judgment calls are yours. A glow or a serif can be exactly right for a brief, so the detector reports those as critique, never as defects.
 
 ## Web and native keep separate rules
@@ -114,4 +116,4 @@ All three fail open: if one breaks, your session carries on. The catch with fail
 
 ## Where it came from
 
-interface-craft started as a Claude Code plugin built around one person's taste profile. It had strong review machinery, but its rules pushed every project toward the same look. Its sibling, [Design Layer](https://github.com/Barncore/design-layer), was developed for Codex and got the design thinking right: the intent interview, the evolving brief, and taste as context rather than a template. Version 2 merged the two. It kept Design Layer's thinking and interface-craft's Claude-specific machinery, and rewrote the text throughout. Version 2.1 rebuilt the interview around seeds, reading boards and the research in [research.md](research.md). Version 2.2 added native app checks adapted from Expo's skills, and more of Emil Kowalski's guidance: worst-case data, motion review, stutter diagnosis and gesture defaults. Version 2.3 added frame-by-frame motion capture, measured fidelity to a concept, and product visuals that act out their job. Version 2.4 settled the places where Emil's advice and interface-craft's rules disagreed, such as form errors, see-through surfaces and when to use a library, and kept each older rule's protection where it still mattered.
+interface-craft started as a Claude Code plugin built around one person's taste profile. It had strong review machinery, but its rules pushed every project toward the same look. Its sibling, [Design Layer](https://github.com/Barncore/design-layer), was developed for Codex and got the design thinking right: the intent interview, the evolving brief, and taste as context rather than a template. Version 2 merged the two. It kept Design Layer's thinking and interface-craft's Claude-specific machinery, and rewrote the text throughout. Version 2.1 rebuilt the interview around seeds, reading boards and the research in [research.md](research.md). Version 2.2 added native app checks adapted from Expo's skills, and more of Emil Kowalski's guidance: worst-case data, motion review, stutter diagnosis and gesture defaults. Version 2.3 added frame-by-frame motion capture, measured fidelity to a concept, and product visuals that act out their job. Version 2.4 settled the places where Emil's advice and interface-craft's rules disagreed, such as form errors, see-through surfaces and when to use a library, and kept each older rule's protection where it still mattered. Version 2.5 carried the interview's remembered moment through to the design and its review, and added page forms and image sets, with ideas adapted from Nate Herk's scroll-craft.

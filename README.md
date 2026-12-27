@@ -45,7 +45,7 @@ Then run the setup check and, for the round-three images, set up Codex. [docs/se
 | Node.js 18 or later | yes | The hooks and scripts are plain Node with no dependencies |
 | Codex CLI signed in with a ChatGPT account | for images | Without it, the interview still runs and round three happens in words |
 | Windows x64 | for the bundled detector and live editing | Elsewhere, reviews use the model's own pattern checks instead |
-| Playwright in the project, plus Chrome or Edge | for frame-by-frame motion capture | Without it, motion is checked by stepping through the browser's DevTools |
+| Playwright in the project, plus Chrome, Edge or the Chromium browser named in `CHROME_PATH` | for frame-by-frame motion capture | Without it, motion is checked by stepping through the browser's DevTools |
 | FFmpeg | for scoring a build against its concept, and for loop checks | Without it, the comparison is by eye |
 
 ## What's inside
@@ -54,8 +54,8 @@ Then run the setup check and, for the round-three images, set up Codex. [docs/se
 | --- | --- |
 | `route` | Entry point. Reads your project's design files and hands off to the right skill. |
 | `intent-interview` | The three-round interview, seeds, reading boards and the direction. |
-| `explore` | Concept directions and one-axis variants, compared full size. |
-| `build` | Implementation, with references for type, colour, motion, gesture, copy and native platforms. |
+| `explore` | Concept directions and one-axis variants, compared full size, with a guide to what each kind of page does with its navigation, opening and ending. |
+| `build` | Implementation, with references for type, colour, motion, gesture, copy, image sets and native platforms. |
 | `verify` | Screenshots plus three blind reviewer agents, with separate pattern checks for websites and native apps, and worst-case data for anything that shows user data. |
 | `feedback` | An append-only record of your reactions, and taste proposals from repeats. |
 | `deslop` | Strips generated cruft without touching what does work. |
@@ -69,7 +69,7 @@ How it all fits together, and why it's built this way: [docs/how-it-works.md](do
 
 ## What leaves your machine
 
-Image prompts go to OpenAI through your own Codex sign-in, and only when the interview or `explore` asks for images. Usage counts against your ChatGPT plan. Nothing else leaves: the detector runs locally, and reviews and the interview run inside your normal Claude Code session.
+Image prompts, and any reference image a prompt tells Codex to open, go to OpenAI through your own Codex sign-in, and only when the interview or `explore` asks for images. Usage counts against your ChatGPT plan. Nothing else leaves: the detector runs locally, and reviews and the interview run inside your normal Claude Code session.
 
 One cost to know about: the routing hook adds about 60 tokens to every prompt in every Claude Code session, design or not. It tells Claude to ignore it when there's nothing visual in play. If that bothers you, disable the plugin outside design work.
 
@@ -82,4 +82,4 @@ One cost to know about: the routing hook adds about 60 tokens to every prompt in
 
 ## Credits and licence
 
-Apache 2.0. interface-craft builds on Emil Kowalski's and Jakub Krehel's skills, Anthropic's frontend-design skill, User Interface Wiki, Impeccable, Vercel's Web Interface Guidelines, and its sibling plugin for Codex, [Design Layer](https://github.com/Barncore/design-layer). [NOTICE.md](NOTICE.md) says exactly what came from where.
+Apache 2.0. interface-craft builds on Emil Kowalski's and Jakub Krehel's skills, Anthropic's frontend-design skill, User Interface Wiki, Impeccable, Vercel's Web Interface Guidelines, Nate Herk's scroll-craft, and its sibling plugin for Codex, [Design Layer](https://github.com/Barncore/design-layer). [NOTICE.md](NOTICE.md) says exactly what came from where.

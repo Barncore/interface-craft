@@ -15,18 +15,19 @@ Negative constraints like "no hype" or "no gamification" rule out those devices,
 
 ## Turn material into a concept
 
-- **Structures before styling.** For an open whole surface, sketch several materially different structures from the content, task and behaviour (an index, a canvas, a sequence, a place) before choosing one.
+- **Structures before styling.** For an open whole surface, sketch several materially different structures from the content, task and behaviour (an index, a canvas, a sequence, a place) before choosing one. For a website or page, then check in [page-forms.md](page-forms.md) that the navigation, opening and ending follow from the structure you chose.
 - **The opening is a thesis.** Open with the most characteristic thing in the subject's world: a headline, an image, a live demonstration, an interactive moment. A big number with a small label and a gradient accent is the template answer; use it only if it is truly the best one.
 - **Structure is information.** Numbering, eyebrows, dividers and labels should encode something true about the content. Numbered markers belong to real sequences.
 - **Dark or light from the scene.** Write one sentence of physical scene (who uses this, where, under what light) and let it answer the light-or-dark question. "Dashboards are dark" is a category habit, not a reason.
 - **Colour strategy before colours.** Pick the strategy first: restrained (neutrals and one accent), committed (one saturated hue carries a large share of the surface), full palette (three or four named roles), or drenched (the surface is the colour). Then pick values.
 - **Prove, don't claim.** Show the subject doing its job, with specifics a competitor could not paste in. Demonstration data can be authored at full fidelity and labelled synthetic; prices, customers, benchmarks and capabilities are never invented.
 - **Commit every part.** Once a visual world is chosen, rebuild navigation, buttons, inputs and links in its vocabulary. One stock component inside a committed form is a lapse.
-- **Pace the scroll.** Vary density, scale, imagery and quiet inside one grammar, so a dense passage earns a quiet one, and end on a real close.
+- **Build to one moment.** The brief's Direction names what people should remember. Give it the best imagery or the boldest effect, and keep what comes just before it quiet, so the change registers. Strength is relative: three big moments flatten each other, and nobody can say afterwards what happened.
+- **Pace the scroll.** Vary density, scale, imagery and quiet inside one grammar, so a dense passage earns a quiet one. Name what each section should make people feel; when two neighbours get the same answer, one of them is filler. End on a real close, the one the brief's Ending describes.
 
 ## Check the plan before building
 
-Write a compact plan: palette roles with values, type roles, the layout idea in a sentence (ASCII wireframes help compare structures), and the signature element. Then review it against the brief. If any part is what you would produce for any similar project, revise that part and say what changed. Do most of this in your own reasoning, and show the user ideas once they are worth their attention.
+Write a compact plan: palette roles with values, type roles, the layout idea in a sentence (ASCII wireframes help compare structures), and the signature element. The signature serves the brief's moment, and it's something people could describe to a friend; a common effect with its settings changed doesn't count. Then review the plan against the brief. If any part is what you would produce for any similar project, revise that part and say what changed. Do most of this in your own reasoning, and show the user ideas once they are worth their attention.
 
 ## The standing exit
 

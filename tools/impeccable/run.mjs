@@ -9,11 +9,13 @@ export function engineEnv(){
   const env={...process.env};
   if(!env.IMPECCABLE_BROWSER){
     const candidates=[
+      env.CHROME_PATH,
+      env.PUPPETEER_EXECUTABLE_PATH,
       path.join(env.ProgramFiles||'C:/Program Files','Microsoft/Edge/Application/msedge.exe'),
       path.join(env['ProgramFiles(x86)']||'C:/Program Files (x86)','Microsoft/Edge/Application/msedge.exe'),
       path.join(env.ProgramFiles||'C:/Program Files','Google/Chrome/Application/chrome.exe')
     ];
-    const browser=candidates.find(p=>fs.existsSync(p));
+    const browser=candidates.find(p=>p&&fs.existsSync(p));
     if(browser)env.IMPECCABLE_BROWSER=browser;
   }
   return env;

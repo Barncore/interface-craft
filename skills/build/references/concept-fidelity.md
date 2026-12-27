@@ -28,7 +28,7 @@ Decide by what the concept depicts, never by what feels easiest in the current s
 
 Keeping the palette and mood while redrawing the layout is a second art direction, not an adaptation. Ask before substituting a different visual driver.
 
-Keep each generated asset's prompt alongside it (a sidecar note) so later work understands the asset. Generated imagery is material, not proof: it never stands in for real photographs, testimonials or product claims.
+When a page needs several generated images, [image-sets.md](image-sets.md) covers making them look like one shoot. Keep each generated asset's prompt alongside it (a sidecar note) so later work understands the asset. Generated imagery is material, not proof: it never stands in for real photographs, testimonials or product claims.
 
 ## Measure the match
 

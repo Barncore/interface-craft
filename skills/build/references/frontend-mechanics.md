@@ -10,6 +10,7 @@ The craft floor for web UI. These are defaults that generated interfaces most of
 - Loading is not empty. Show the empty state only once data has arrived and is empty, and keep stale content on screen while it refetches; "Nothing here yet" flashing before the first load tells the user something false.
 - Prefer undo over confirmation when recovery is safe; confirm only what is truly unrecoverable.
 - Optimistic local updates roll back with clear feedback on a server error. Feedback appears near its trigger.
+- A choice the visitor makes on the page (a size, a plan, a finish) still shows in the form or button at the end. Resetting it there throws their work away.
 - Overlays escape `overflow` ancestors (dialog, popover, portal). A modal is for tasks that need interruption or protected focus; try inline or progressive disclosure first.
 - Dim the page only behind a modal, where the scrim says the rest is blocked. A side panel, inspector or drawer that people use alongside the page gets no scrim and no focus trap: a `<dialog>` opened with `show()` leaves the page usable, and `showModal()` blocks it.
 - Default state keeps content visible: if a script fails, entrance animations must not leave the page blank.
@@ -28,6 +29,7 @@ The craft floor for web UI. These are defaults that generated interfaces most of
 - On mobile, primary controls sit within thumb reach; at narrow widths data tables become stacked cards rather than shrinking or side-scrolling. Keep the same information architecture everywhere and hide nothing important on mobile.
 - Hint at hidden content: let the next carousel item peek past the edge, or show a disclosure control.
 - No fixed widths or heights on text containers; plan for long and translated strings.
+- A `ch` width belongs on the text element itself. On a wrapper it's measured in the wrapper's small font: `max-width: 20ch` around a 60px headline came out 178px wide and broke two lines into six.
 
 ## Mobile browsers
 
@@ -47,6 +49,7 @@ For websites and web apps on a phone: the fixes that separate a website in a bro
 - Optical alignment beats geometric for icons in buttons, punctuation and curves.
 - Decorative layers (glows, gradients, blurs) set `pointer-events: none`.
 - A 1px outline helps images hold their edge against a similar background.
+- `clip-path` cuts at the element's box, and large type with a `line-height` below 1 spills outside that box, so a clipped reveal shaves the tops and tails off its letters. Give the clipped element vertical padding, with a matching negative margin if the layout has to stay put.
 - A sticky header shows its edge (a hairline, a soft shadow or a fade) only while content sits under it; at the top of the page, a permanent border separates nothing. Watch a 1px marker above the header with an `IntersectionObserver` rather than listening to scroll. A rule that belongs to the design's own line work stays. Native navigation bars do this themselves.
 
 ## Common AI tells

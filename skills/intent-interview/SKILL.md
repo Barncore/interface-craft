@@ -115,8 +115,12 @@ Converge on one direction, usually a hybrid, and write it into the brief:
 - the one thing it must say
 - the shift (how people should see the project after, against how they see it before)
 - the tension it holds
+- the moment people should remember, and where it happens in the design
+- how people should leave: the last thing they see or do
 - what it takes from each reading
 - what it rules out, including the category default
+
+There is one moment, and the direction's strongest effect belongs to it. In one real brief, the user ranked one good moment above another, and the design's only surprise still went to the runner-up. If no answer named a moment or an ending, propose them from the user's stories and say they're your proposal when you show the direction.
 
 Taste joins here. If the user has a taste profile skill (for example `my-taste`), read it as [authority-and-context.md](../route/references/authority-and-context.md) describes: heavily on their own projects, below the brief on anyone else's.
 
